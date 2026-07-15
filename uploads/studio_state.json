@@ -1,0 +1,138 @@
+{
+  "hero": {
+    "title": "QUINTO ÁNGULO",
+    "subtitle": "ESTUDIO CREATIVO & AUDIOVISUAL",
+    "description": "Creamos narrativas visuales de alto impacto. Especialistas en cinematografía, comerciales, fotografía editorial y dirección creativa para marcas y proyectos independientes.",
+    "mediaType": "image",
+    "mediaUrl": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&q=80&w=1600",
+    "primaryBtnText": "Explorar Portafolio",
+    "secondaryBtnText": "Iniciar Sesión"
+  },
+  "portfolioBg": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&q=80&w=1600",
+  "projects": [
+    {
+      "title": "jfjiejgijeig",
+      "description": "egeggeeg",
+      "longDescription": "eeieiieie",
+      "category": "Cinematografía",
+      "date": "2026-07-01",
+      "mainImage": "",
+      "gallery": [],
+      "videoUrl": "",
+      "videos": [],
+      "isPrivate": false,
+      "files": [],
+      "id": "proj-1782917002281"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "134234122483705144",
+      "category": "Retratos",
+      "url": "/uploads/1782919280109-134234122483705144.jpg",
+      "id": "gal-1782919280250-0-l1dgb",
+      "createdAt": "2026-07-01"
+    },
+    {
+      "title": "134234122879357701",
+      "category": "Retratos",
+      "url": "/uploads/1782919279978-134234122879357701.jpg",
+      "id": "gal-1782919280250-1-kk79u",
+      "createdAt": "2026-07-01"
+    },
+    {
+      "title": "134262765443560236",
+      "category": "Retratos",
+      "url": "/uploads/1782919279895-134262765443560236.jpg",
+      "id": "gal-1782919280250-2-bbe5f",
+      "createdAt": "2026-07-01"
+    },
+    {
+      "title": "image_3",
+      "category": "Retratos",
+      "url": "/uploads/1782919279997-image_3.jpg",
+      "id": "gal-1782919280250-3-cx2ak",
+      "createdAt": "2026-07-01"
+    }
+  ],
+  "galleryCategories": [
+    "Todos",
+    "Retratos",
+    "Detrás de Cámaras",
+    "Conceptual"
+  ],
+  "about": {
+    "name": "Camilo Torrijos",
+    "title": "Director Audiovisual & Fotógrafo",
+    "profileImage": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=800",
+    "bio": "Soy director y fotógrafo apasionado por encontrar la simetría perfecta y la luz natural en cada composición.",
+    "experience": "Más de 8 años capturando momentos cinematográficos y desarrollando comerciales de alto impacto para marcas líderes en Latinoamérica. Mi meta es transformar ideas complejas en narrativas visuales elegantes e inolvidables.",
+    "history": "Quinto Ángulo Studio nació bajo la premisa de explorar los límites tradicionales del encuadre. El 'quinto ángulo' representa esa perspectiva inusual, fuera de los estándares tradicionales, que otorga un carácter premium y original a cada producción.",
+    "services": [
+      {
+        "id": "srv-1",
+        "title": "Cinematografía & Dirección",
+        "description": "Dirección completa de cortometrajes, videos musicales y documentales con enfoque artístico.",
+        "icon": "Film"
+      },
+      {
+        "id": "srv-2",
+        "title": "Comerciales & Videoclips",
+        "description": "Contenido publicitario de alta conversión adaptado para televisión, pantallas gigantes y redes.",
+        "icon": "Video"
+      },
+      {
+        "id": "srv-3",
+        "title": "Fotografía Editorial",
+        "description": "Sesiones fotográficas premium de retratos, portadas de revistas y moda con iluminación avanzada.",
+        "icon": "Camera"
+      },
+      {
+        "id": "srv-4",
+        "title": "Postproducción & Color",
+        "description": "Edición profesional, etalonaje cinematográfico (Color Grading) y optimización de audio envolvente.",
+        "icon": "Layers"
+      }
+    ]
+  },
+  "contact": {
+    "email": "quintoangulomps@gmail.com",
+    "phone": "+56 9 1234 5678",
+    "address": "Av. Providencia 1450, Santiago, Chile",
+    "socials": [
+      {
+        "id": "soc-1",
+        "platform": "instagram",
+        "url": "https://instagram.com/quintoangulo"
+      },
+      {
+        "id": "soc-3",
+        "platform": "tiktok",
+        "url": "https://tiktok.com/@quintoangulo"
+      },
+      {
+        "id": "soc-4",
+        "platform": "facebook",
+        "url": "https://facebook.com/quintoangulo"
+      }
+    ]
+  },
+  "users": [
+    {
+      "id": "u-admin",
+      "username": "Camilo13",
+      "password": "Camilo@13",
+      "name": "Administrador Quinto Ángulo",
+      "role": "admin",
+      "isActive": true,
+      "assignedProjectIds": [],
+      "email": "quintoangulomps@gmail.com"
+    }
+  ],
+  "logoConfig": {
+    "badgeText": "5º",
+    "titleText": "QUINTO ÁNGULO",
+    "subtitleText": "STUDIO",
+    "logoUrl": ""
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Quinto Ángulo Studio",
+  "description": "Sitio web profesional y panel de administración para el estudio creativo y audiovisual Quinto Ángulo Studio. Totalmente gestionable e interactivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
